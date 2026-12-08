@@ -1,0 +1,16 @@
+# Node.js / React / Next.js kullanıyorsan:
+node_modules/
+.next/
+dist/
+build/
+
+# Python / Flask kullanıyorsan:
+__pycache__/
+venv/
+.venv/
+*.pyc
+
+# Genel gizli dosyalar ve sistem kalıntıları:
+.env
+.DS_Store
+Thumbs.db
